@@ -1,0 +1,12 @@
+{
+    "backdoor": 0,
+    "ddos": 1,
+    "dos": 2,
+    "injection": 3,
+    "mitm": 4,
+    "normal": 5,
+    "password": 6,
+    "ransomware": 7,
+    "scanning": 8,
+    "xss": 9
+}
